@@ -14,15 +14,23 @@ En Linux también puedes abrir el proyecto y la escena con el siguiente comando 
 bash "$HOME/Documents/Monte-Hua-Accion/Abrir-en-Linux.sh"
 ```
 
+## Probar los movimientos en el patio
+
+Al pulsar **Play** en el patio, Chung Myung empieza de pie en el valle. El panel derecho muestra los controles y el nombre del movimiento actual.
+
+Usa **A/D** para caminar, **Shift** para correr y **Espacio** para saltar. Puedes practicar el dash y los golpes en cualquier parte del escenario. Pulsa **K** o **I** en el suelo para probar los especiales y **Esc** durante el vídeo para omitirlo. En reposo, **Tab** recorre las poses adicionales. Al moverte vuelves al control normal. **F2** alterna entre la prueba libre y el reto de los sellos.
+
+La [guía de montaje de los sprites](Assets/Art/Guia/Montaje.txt) explica el orden de los dibujos, el pivote y cómo conectarlos al personaje.
+
 ## Ver las dos cinemáticas
 
-Pulsa **T**, espera a que termine la entrada del personaje y pulsa **K**. Al volver al patio, espera a que se llene la barra de especial y pulsa **I**. Prueba también a mirar hacia la izquierda. **Esc** permite omitir un vídeo. Los dos especiales se activan en el suelo y comparten el ataque Floración del prototipo.
+Desde la prueba libre, pulsa **K**. Al volver al patio, espera a que se llene la barra de especial y pulsa **I**. Prueba también a mirar hacia la izquierda. **Esc** permite omitir un vídeo. Los dos especiales se activan en el suelo y comparten el ataque Floración del prototipo.
 
 Lee [Guia_de_especiales.md](Guia_de_especiales.md) para ver los tiempos, la integración y cómo editar las secuencias de anime 2D.
 
 ## Primera partida
 
-Avanza a la derecha hasta la flor. Cada sello tiene tres puntos de resistencia. Pulsa **K** para quitar dos y, cuando termine el movimiento, **J** para el último. También puedes usar tres golpes simples. Los dos primeros sellos están hacia la derecha y el último a la izquierda. Cuando el anillo rojo parpadee, salta por encima de la onda o usa el dash para cruzarla. Tienes cinco puntos de vida.
+Pulsa **F2** para entrar al reto. Avanza a la derecha hasta la flor. Cada sello tiene tres puntos de resistencia. Pulsa **K** para quitar dos y, cuando termine el movimiento, **J** para el último. También puedes usar tres golpes simples. Los dos primeros sellos están hacia la derecha y el último a la izquierda. Cuando el anillo rojo parpadee, salta por encima de la onda o usa el dash para cruzarla. Tienes cinco puntos de vida.
 
 Pulsa **T** si prefieres practicar. Los sellos vuelven a aparecer sin lanzar ondas y puedes probar todos los movimientos sin límite de tiempo.
 

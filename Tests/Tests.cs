@@ -31,6 +31,12 @@ class Tests
   d.Reset(false);Play(60); Play(30,new Controls{Axis=1});Play(1800);Test(d.State==Move.Lost,"loss");
   d.Reset(true);Play(60);Play(2000,new Controls{Axis=1,Sprint=true});
   Test(d.Health==5&&d.X==1826&&!d.Wave,"practice and limits");
+  d.ResetSolo();Test(d.State==Move.Idle&&d.Y==0,"solo starts on the floor");
+  d.X=d.Target-50;
+  Play(60,new Controls{Special=true});Play(45,new Controls{Punch=true});
+  Test(d.Strength==3&&d.Seals==0,"solo attacks have no invisible target");
+  Play(30,new Controls{Jump=true});Test(d.Y>210,"solo jump");
+  Play(600);Test(d.State==Move.Idle&&d.Health==5&&!d.Wave,"solo lands without hazards");
   d.Reset(false);Play(60);d.X=730;d.NextPulse=.1;Play(60,new Controls{Jump=true});
   Test(d.Health==5,"avoid pulse via jump");
   d.Reset(false);Play(60);d.X=730;d.NextPulse=.1;Play(60,new Controls{Dash=true});

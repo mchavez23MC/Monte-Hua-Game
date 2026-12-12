@@ -8,9 +8,11 @@ namespace MonteHua
         [SerializeField] Camera stageCamera = null;
         [SerializeField] Sprite[] frames = null;
         [SerializeField] bool startInPractice = false;
+        [SerializeField] bool startInSolo = false;
         readonly Dojo game = new Dojo();
         SpriteRenderer hero;
         Garden garden;
+        Muestrario muestrario;
         Cinematica movies;
         bool paused;
         float fit;
@@ -26,10 +28,28 @@ namespace MonteHua
                 return;
             }
             hero = GetComponent<SpriteRenderer>();
-            garden = new Garden();
             movies = new Cinematica(gameObject);
-            game.Reset(startInPractice);
+            SetMode(startInSolo && !startInPractice, startInPractice);
             Present();
+        }
+
+        void SetMode(bool solo, bool practice)
+        {
+            paused = false;
+            if (solo)
+            {
+                garden?.Dispose();
+                garden = null;
+                muestrario = new Muestrario();
+                game.ResetSolo();
+            }
+            else
+            {
+                muestrario = null;
+                garden = garden ?? new Garden();
+                garden.Clear();
+                game.Reset(practice);
+            }
         }
 
         static Controls ReadKeys()
@@ -53,13 +73,15 @@ namespace MonteHua
                 movies.Update(Input.GetKeyDown(KeyCode.Escape));
                 return;
             }
-            if (Input.GetKeyDown(KeyCode.R) || Input.GetKeyDown(KeyCode.T))
+            if (Input.GetKeyDown(KeyCode.F2))
             {
-                game.Reset(Input.GetKeyDown(KeyCode.T) ? !game.Practice : game.Practice);
-                paused = false;
-                garden.Clear();
+                SetMode(muestrario == null, false);
             }
-            if (Input.GetKeyDown(KeyCode.Escape) && !game.Finished()) paused = !paused;
+            else if (muestrario == null && (Input.GetKeyDown(KeyCode.R) || Input.GetKeyDown(KeyCode.T)))
+            {
+                SetMode(false, Input.GetKeyDown(KeyCode.T) ? !game.Practice : game.Practice);
+            }
+            if (muestrario == null && Input.GetKeyDown(KeyCode.Escape) && !game.Finished()) paused = !paused;
             if (!paused && !game.Finished())
             {
                 double previous = game.Clock;
@@ -68,7 +90,9 @@ namespace MonteHua
                 game.Tick(Time.deltaTime, keys);
                 if (keys.Special && game.State == Move.Bloom && previousState != Move.Bloom)
                     movies.Begin(Input.GetKeyDown(KeyCode.I), game.Face < 0);
-                garden.Advance(game, (float)(game.Clock - previous));
+                if (muestrario != null)
+                    muestrario.UpdatePreview(game, keys, Input.GetKeyDown(KeyCode.Tab));
+                garden?.Advance(game, (float)(game.Clock - previous));
             }
             Present();
         }
@@ -82,10 +106,10 @@ namespace MonteHua
             transform.position = new Vector3((float)game.X / 100, (float)game.DisplayHeight() / 100, 0);
             float size = game.State == Move.Run ? .562f : .585f;
             transform.localScale = new Vector3(size,size,1);
-            hero.sprite = frames[game.SpriteIndex()];
+            hero.sprite = frames[muestrario?.SpriteIndex(game) ?? game.SpriteIndex()];
             hero.flipX = game.Face < 0;
             hero.color = new Color(1,1,1,game.Immunity > 0 && Mathf.Sin((float)game.Clock*32)>0 ? .56f : 1f);
-            garden.Draw(game,frames);
+            garden?.Draw(game,frames);
         }
 
         static readonly Color Dark = new Color(.092f,.06f,.125f,.92f);
@@ -106,7 +130,7 @@ namespace MonteHua
         }
         void OnGUI()
         {
-            if (Event.current.type != EventType.Repaint || garden==null) return;
+            if (Event.current.type != EventType.Repaint || !hero) return;
             if (movies.Busy) { movies.Draw(); return; }
             if (label==null) label=new GUIStyle(GUI.skin.label){fontStyle=FontStyle.Bold,wordWrap=false};
             Matrix4x4 previous=GUI.matrix;
@@ -116,6 +140,13 @@ namespace MonteHua
             Box(0,0,Screen.width,margin.y,Color.black);
             Box(0,Screen.height-margin.y,Screen.width,margin.y,Color.black);
             GUI.matrix=Matrix4x4.TRS(margin,Quaternion.identity,new Vector3(fit,fit,1));
+            if (muestrario != null)
+            {
+                muestrario.DrawControls(game);
+                GUI.matrix=previous;
+                GUI.color=original;
+                return;
+            }
             Box(32,28,306,82,Dark);Box(32,28,4,82,Rose);
             Text("CHUNG MYUNG",55,36,249,20,Cream);
             for(int i=0;i<5;i++)Box(57+i*51,78,45,8,i<game.Health?Rose:new Color(.42f,.32f,.42f));
@@ -124,7 +155,7 @@ namespace MonteHua
             Text(game.Practice?"Sellos rotos   "+game.Seals:"Sellos   "+game.Seals+" / 3",1120,65,242,17,Rose);
             Box(0,683,1408,109,Dark);
             Text("A / D   Caminar      Shift   Correr      Espacio   Saltar      L   Dash      J   Golpe      K / I   Especiales",36,697,1090,20,Cream);
-            Text("T   Cambiar modo        R   Reiniciar        Esc   Pausa",36,739,850,15,Rose);
+            Text("T   Cambiar modo        R   Reiniciar        Esc   Pausa        F2   Prueba libre",36,739,850,15,Rose);
             Text("DASH",1097,698,112,16,Cream);Text("ESPECIAL",1221,698,156,16,Cream);
             Box(1099,736,96,5,new Color(.35f,.27f,.32f));Box(1099,736,96*(1-(float)game.DashCooldown/.85f),5,Rose);
             Box(1223,736,138,5,new Color(.35f,.27f,.32f));Box(1223,736,138*(1-(float)game.BloomCooldown/1.65f),5,Rose);

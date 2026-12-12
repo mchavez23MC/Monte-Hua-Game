@@ -1,0 +1,34 @@
+Montaje de Chung Myung en Unity
+
+Abre Assets/Scenes/MonteHua.unity para ver el montaje terminado.
+En la jerarquía, selecciona Chung Myung. Su Sprite Renderer muestra un dibujo
+completo cada vez. Los pies de todos los dibujos comparten el mismo pivote.
+
+1. Importa los PNG de poses, caminar y correr como Sprite (2D and UI), en
+   modo Single, a 100 píxeles por unidad. Cada lienzo mide 704 × 560 px.
+   El pivote Custom en Unity es (0.5, 0.0357143), a 352 px de la izquierda
+   y 20 px del borde inferior. El inventario sprites.json lo expresa desde
+   arriba como (352, 540). Mantén el lienzo completo al retocar un dibujo.
+
+2. En el componente Patio, asigna Main Camera a Stage Camera y los sprites
+   a Frames en el orden de los identificadores de Assets/Art/sprites.json.
+   Los índices 0–35 son las poses numeradas, 36–95 los archivos 00–59 de
+   caminar y 96–125 los archivos 00–29 de correr. Para reemplazar un dibujo
+   en el montaje existente, conserva su nombre y su archivo .meta.
+
+3. Coloca los pies a Y = 0. La escena usa el sprite Valle.png como fondo y
+   una cámara ortográfica. Patio actualiza el Sprite Renderer y lo voltea
+   al cambiar de dirección. Dojo.SpriteIndex() elige los dibujos según la
+   distancia al caminar o correr y según la fase del salto, dash o golpe.
+
+4. En el componente Patio, Start In Solo abre la prueba libre si Start
+   In Practice está desactivado. F2 alterna con el reto. En reposo, Tab
+   recorre el paso original, la carrera original, la estocada, el impacto
+   con caída y el descanso. Cada secuencia se repite hasta pulsar Tab o
+   iniciar un movimiento. J encadena puño y palma si vuelves a pulsarlo
+   al terminar el primer golpe. K e I reproducen los especiales de
+   Assets/StreamingAssets/MonteHua antes de volver al movimiento Floración.
+
+5. Elige Monte Hua → Verificar proyecto para comprobar la cámara, las
+   referencias y los pivotes. Pulsa Play y haz clic en Game para probar
+   el teclado. El panel de la derecha indica la acción que estás viendo.

@@ -19,12 +19,13 @@ namespace MonteHua
         public int Face, Health, Seals, Strength, WaveDir;
         public bool Practice, Started, Wave;
         double vy, speed, bufferedJump, bufferedPunch, combo, stun, wait;
-        bool didHit, palm, airDash;
+        bool didHit, palm, airDash, solo;
 
         public Dojo() { Reset(false); }
 
         public void Reset(bool practice)
         {
+            solo = false;
             X = 426;
             Y = 310;
             CameraLeft = Clock = vy = speed = Immunity = combo = stun = wait = 0;
@@ -39,6 +40,14 @@ namespace MonteHua
             NextPulse = 4.8;
             Started = Wave = palm = airDash = false;
             Enter(Move.Arrive);
+        }
+
+        public void ResetSolo()
+        {
+            Reset(true);
+            solo = true;
+            Y = 0;
+            Enter(Move.Idle);
         }
 
         void Enter(Move next)
@@ -138,7 +147,7 @@ namespace MonteHua
                 {
                     didHit = true;
                     double reach = special ? 356 : 177;
-                    if (wait <= 0 && Math.Abs(Target - X) <= reach && (Target - X) * Face > -57)
+                    if (!solo && wait <= 0 && Math.Abs(Target - X) <= reach && (Target - X) * Face > -57)
                         Contact(special);
                 }
             }
@@ -169,7 +178,7 @@ namespace MonteHua
                 Distance += advance;
             }
             CameraLeft += (Math.Max(0, Math.Min(575, X - 704)) - CameraLeft) * (1 - Math.Exp(-8 * dt));
-            if (!Finished()) Trial(dt);
+            if (!solo && !Finished()) Trial(dt);
         }
 
         void Contact(bool special)

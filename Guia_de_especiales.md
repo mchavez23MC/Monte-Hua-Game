@@ -7,7 +7,7 @@ La secuencia empieza en el patio de combate. Los ocho planos ilustrados de la ve
 | K | Empalizada del Ciruelo | 7,60 s | 365 |
 | I | Vendaval de Pétalos | 9,79 s | 470 |
 
-Los archivos WebM están en `Assets/StreamingAssets/MonteHua`. Son vídeos VP8 de 1920 × 1080 a 48 fps, con fondo negro opaco, destellos y sin sonido. La prueba conserva la jugabilidad del proyecto anterior. **T** cambia al modo de práctica. Con el personaje en el suelo pulsa **K** o **I**. **Esc** permite omitir el vídeo. El rival azul forma parte de la grabación. Al terminar, el patio reanuda el ataque Floración y comprueba el alcance. Los dos especiales comparten daño y recarga.
+Los archivos WebM están en `Assets/StreamingAssets/MonteHua`. Son vídeos VP8 de 1920 × 1080 a 48 fps, con fondo negro opaco, destellos y sin sonido. La prueba conserva la jugabilidad del proyecto anterior. El patio se abre en prueba libre. **F2** abre el reto y, dentro del reto, **T** cambia al modo de práctica con sellos. Con el personaje en el suelo pulsa **K** o **I**. **Esc** permite omitir el vídeo. El rival azul forma parte de la grabación. Al terminar, el patio reanuda el ataque Floración y comprueba el alcance. Los dos especiales comparten daño y recarga.
 
 ## Coreografía
 

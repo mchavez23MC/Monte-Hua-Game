@@ -466,6 +466,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 16107956d957267eb9d84c95186d106b, type: 3}
   - {fileID: 21300000, guid: ab855283a87ab95e611e3b1f1804bd12, type: 3}
   startInPractice: 0
+  startInSolo: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
