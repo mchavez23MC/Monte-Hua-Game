@@ -1,0 +1,10 @@
+#!/bin/bash
+set -eu
+i=$1
+project=..
+if [ "$i" = 0 ];then name=Empalizada;preview=01_Empalizada_Accion;N=365;else name=Vendaval;preview=02_Vendaval_Accion;N=470; fi
+assets=$project/Assets/StreamingAssets/MonteHua
+mkdir -p "$assets" frames
+for part in {0..7};do ./render "$i" 1920 8 $part $N & done
+wait
+ffmpeg -loglevel error -y -framerate 48 -i "frames/${i}_%04d.jpg" -filter_complex "[0:v]scale=1920:1080:in_range=full:out_range=tv,format=yuv420p,split[v1][v2]" -map '[v1]' -an -c:v libx264 -crf 15 -preset veryfast -threads 5 -movflags +faststart "./$preview.mp4" -map '[v2]' -an -c:v libvpx -crf 10 -b:v 12M -quality good -cpu-used 6 -threads 6 -g 48 "$assets/$name.webm"

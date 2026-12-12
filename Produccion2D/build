@@ -1,0 +1,1 @@
+g++ -std=c++17 -O3 -ffast-math shot.cpp -o render $(pkg-config --cflags --libs cairo) -ljpeg
