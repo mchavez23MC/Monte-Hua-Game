@@ -9,7 +9,7 @@ namespace MonteHua
 {
     public static class HuaEditor
     {
-        const string Scene = "Assets/Scenes/MonteHua.unity";
+        const string Scene = "Assets/Scenes/Nivel1.unity";
 
         [MenuItem("Monte Hua/Abrir patio")]
         public static void Open()
@@ -21,8 +21,8 @@ namespace MonteHua
         [MenuItem("Monte Hua/Verificar proyecto")]
         public static void Verify()
         {
-            var hero = UnityEngine.Object.FindFirstObjectByType<Patio>();
-            if(!hero) throw new InvalidOperationException("Primero abre la escena MonteHua.");
+            var hero = UnityEngine.Object.FindAnyObjectByType<Patio>();
+            if(!hero) throw new InvalidOperationException("Primero abre la escena Nivel1.");
             var data = new SerializedObject(hero);
             if(!data.FindProperty("stageCamera").objectReferenceValue)
                 throw new InvalidOperationException("Falta la cámara del patio.");
@@ -37,18 +37,32 @@ namespace MonteHua
         }
 
         [MenuItem("Monte Hua/Compilar para Linux")]
-        public static void BuildLinux()
+        public static void BuildLinux() => Build(BuildTarget.StandaloneLinux64, "Builds/Linux/MonteHua.x86_64");
+
+        // Genera el .exe y un .zip listo para entregar.
+        [MenuItem("Monte Hua/Compilar para Windows")]
+        public static void BuildWindows()
         {
-            if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
+            if (!Build(BuildTarget.StandaloneWindows64, "Builds/Windows/MonteHua.exe")) return;
+            const string zip = "Builds/MonteHua-Windows.zip";
+            if (System.IO.File.Exists(zip)) System.IO.File.Delete(zip);
+            System.IO.Compression.ZipFile.CreateFromDirectory("Builds/Windows", zip);
+            Debug.Log("Listo en " + zip);
+        }
+
+        static bool Build(BuildTarget target, string path)
+        {
+            if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return false;
             EditorSceneManager.OpenScene(Scene);
             Verify();
-            System.IO.Directory.CreateDirectory("Builds/Linux");
+            var scenes = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path).ToArray();
+            System.IO.Directory.CreateDirectory(System.IO.Path.GetDirectoryName(path));
             var report=BuildPipeline.BuildPlayer(new BuildPlayerOptions{
-                scenes=new[]{Scene},target=BuildTarget.StandaloneLinux64,
-                locationPathName="Builds/Linux/MonteHua.x86_64",options=BuildOptions.None
+                scenes=scenes,target=target,locationPathName=path,options=BuildOptions.None
             });
             if(report.summary.result!=BuildResult.Succeeded)throw new Exception("La compilación falló. Revisa la consola.");
-            Debug.Log("Listo en Builds/Linux/MonteHua.x86_64");
+            Debug.Log("Listo en "+path);
+            return true;
         }
     }
 }

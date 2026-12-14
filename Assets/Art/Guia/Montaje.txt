@@ -21,13 +21,9 @@ completo cada vez. Los pies de todos los dibujos comparten el mismo pivote.
    al cambiar de dirección. Dojo.SpriteIndex() elige los dibujos según la
    distancia al caminar o correr y según la fase del salto, dash o golpe.
 
-4. En el componente Patio, Start In Solo abre la prueba libre si Start
-   In Practice está desactivado. F2 alterna con el reto. En reposo, Tab
-   recorre el paso original, la carrera original, la estocada, el impacto
-   con caída y el descanso. Cada secuencia se repite hasta pulsar Tab o
-   iniciar un movimiento. J encadena puño y palma si vuelves a pulsarlo
-   al terminar el primer golpe. K e I reproducen los especiales de
-   Assets/StreamingAssets/MonteHua antes de volver al movimiento Floración.
+4. El patio empieza directo en el reto de los nueve sellos. Clic
+   izquierdo (o J) da el tajo de espada, Shift el dash y Espacio el
+   salto, igual que en los otros niveles.
 
 5. Elige Monte Hua → Verificar proyecto para comprobar la cámara, las
    referencias y los pivotes. Pulsa Play y haz clic en Game para probar

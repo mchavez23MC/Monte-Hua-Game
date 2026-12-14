@@ -1,0 +1,1289 @@
+fileFormatVersion: 2
+guid: 3948ad11eaa6cff4bafae5b0671ee724
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7683057314925666086
+    second: Impacto2_0
+  - first:
+      213: 7085422095315621797
+    second: Impacto2_1
+  - first:
+      213: -398786334992921250
+    second: Impacto2_2
+  - first:
+      213: -5417214885199585463
+    second: Impacto2_3
+  - first:
+      213: -1668444814879061976
+    second: Impacto2_4
+  - first:
+      213: -8159458688687010923
+    second: Impacto2_5
+  - first:
+      213: -6984750233104420137
+    second: Impacto2_6
+  - first:
+      213: 4105159619438411507
+    second: Impacto2_7
+  - first:
+      213: 2622482940103704353
+    second: Impacto2_8
+  - first:
+      213: 5482383629488507488
+    second: Impacto2_9
+  - first:
+      213: 680256030486623121
+    second: Impacto2_10
+  - first:
+      213: -9006245775949003320
+    second: Impacto2_11
+  - first:
+      213: 5905523948958625622
+    second: Impacto2_12
+  - first:
+      213: 5797227590967914782
+    second: Impacto2_13
+  - first:
+      213: -4849631555460687644
+    second: Impacto2_14
+  - first:
+      213: -3696471831457332390
+    second: Impacto2_15
+  - first:
+      213: 6018001085844922890
+    second: Impacto2_16
+  - first:
+      213: 37315288121368530
+    second: Impacto2_17
+  - first:
+      213: -7193476918321589527
+    second: Impacto2_18
+  - first:
+      213: 5506907516508245600
+    second: Impacto2_19
+  - first:
+      213: -5532377357186631688
+    second: Impacto2_20
+  - first:
+      213: 6504014642757752890
+    second: Impacto2_21
+  - first:
+      213: -3267143560787666876
+    second: Impacto2_22
+  - first:
+      213: 8428614243975713247
+    second: Impacto2_23
+  - first:
+      213: 4434871810231721501
+    second: Impacto2_24
+  - first:
+      213: -3115619782934810860
+    second: Impacto2_25
+  - first:
+      213: -8343584632614824327
+    second: Impacto2_26
+  - first:
+      213: 5126346939713619261
+    second: Impacto2_27
+  - first:
+      213: 7118935630328213858
+    second: Impacto2_28
+  - first:
+      213: 5889175808250307847
+    second: Impacto2_29
+  - first:
+      213: 7914721688726209253
+    second: Impacto2_30
+  - first:
+      213: 8291652639688919188
+    second: Impacto2_31
+  - first:
+      213: 6937618683715704735
+    second: Impacto2_32
+  - first:
+      213: -7635972128453570894
+    second: Impacto2_33
+  - first:
+      213: -6259384612616758899
+    second: Impacto2_34
+  - first:
+      213: 237178414937223188
+    second: Impacto2_35
+  - first:
+      213: 4555806314999661640
+    second: Impacto2_36
+  - first:
+      213: 4465836002028405685
+    second: Impacto2_37
+  - first:
+      213: -4066390469573438787
+    second: Impacto2_38
+  - first:
+      213: 5816950473032323212
+    second: Impacto2_39
+  - first:
+      213: 1695586005259080394
+    second: Impacto2_40
+  - first:
+      213: 1939352851689349714
+    second: Impacto2_41
+  - first:
+      213: -8679411888660758971
+    second: Impacto2_42
+  - first:
+      213: 7157041182109596654
+    second: Impacto2_43
+  - first:
+      213: 7383323058554645649
+    second: Impacto2_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Impacto2_0
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 201
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f5c1ddbe3bf9a60800000000000000
+      internalID: 7683057314925666086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_1
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 205
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7ddf20bd9745260800000000000000
+      internalID: 7085422095315621797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 196
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d8771f0f9377af0800000000000000
+      internalID: -398786334992921250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_3
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 208
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f58b773cf22d4b0800000000000000
+      internalID: -5417214885199585463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_4
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 201
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8288ac9d74e78d8e0800000000000000
+      internalID: -1668444814879061976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_5
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 205
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b0655ad87c3ce80800000000000000
+      internalID: -8159458688687010923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_6
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 186
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2fbf67bae211f90800000000000000
+      internalID: -6984750233104420137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_7
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 107
+        width: 102
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe77ee7ce478f830800000000000000
+      internalID: 4105159619438411507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_8
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 156
+        width: 12
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f376ae65ee46420800000000000000
+      internalID: 2622482940103704353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_9
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 148
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a44163dd6551c40800000000000000
+      internalID: 5482383629488507488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_10
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 168
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193f87d6141c07900800000000000000
+      internalID: 680256030486623121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_11
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 166
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c582b41f23630380800000000000000
+      internalID: -9006245775949003320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_12
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 163
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fad362eb2a4f150800000000000000
+      internalID: 5905523948958625622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_13
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 115
+        width: 44
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e117cb967c3e37050800000000000000
+      internalID: 5797227590967914782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_14
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 126
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e89d357bc5a2bcb0800000000000000
+      internalID: -4849631555460687644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_15
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 129
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a538fbb347e73bcc0800000000000000
+      internalID: -3696471831457332390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_16
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 140
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02a3b35a1c348350800000000000000
+      internalID: 6018001085844922890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_17
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 139
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df5a2d8e02948000800000000000000
+      internalID: 37315288121368530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_18
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 129
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2587ffad2ab2c90800000000000000
+      internalID: -7193476918321589527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_19
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 121
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e076c95377c6c40800000000000000
+      internalID: 5506907516508245600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_20
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 127
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7f97dfa1c0933b0800000000000000
+      internalID: -5532377357186631688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_21
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 112
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38d38b9bd6e24a50800000000000000
+      internalID: 6504014642757752890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_22
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 119
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448db05dd36c8a2d0800000000000000
+      internalID: -3267143560787666876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_23
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 112
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd158f88ff378f470800000000000000
+      internalID: 8428614243975713247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_24
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 97
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e51491a64db8d30800000000000000
+      internalID: 4434871810231721501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_25
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 94
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fadfe805813c4d0800000000000000
+      internalID: -3115619782934810860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_26
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 44
+        width: 71
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976d59b9bf1a53c80800000000000000
+      internalID: -8343584632614824327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_27
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 85
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d358a019161742740800000000000000
+      internalID: 5126346939713619261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_28
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 98
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261b590fc3a8bc260800000000000000
+      internalID: 7118935630328213858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_29
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 104
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7056596023e8ab150800000000000000
+      internalID: 5889175808250307847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_30
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 94
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e20b90217db6dd60800000000000000
+      internalID: 7914721688726209253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_31
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 74
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498869d052ed11370800000000000000
+      internalID: 8291652639688919188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_32
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 82
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97dcfd8f6f574060800000000000000
+      internalID: 6937618683715704735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_33
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 65
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2becdb86ec3970690800000000000000
+      internalID: -7635972128453570894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_34
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 65
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d899e64cbd23229a0800000000000000
+      internalID: -6259384612616758899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_35
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 51
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41039b20380aa4300800000000000000
+      internalID: 237178414937223188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_36
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 67
+        width: 41
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844490fa4b9793f30800000000000000
+      internalID: 4555806314999661640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_37
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 50
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3cd0ece26d9fd30800000000000000
+      internalID: 4465836002028405685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_38
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 28
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db29a0f99674197c0800000000000000
+      internalID: -4066390469573438787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_39
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 59
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80d12db2a5f9b050800000000000000
+      internalID: 5816950473032323212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_40
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 52
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac25799fc7ee78710800000000000000
+      internalID: 1695586005259080394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_41
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 29
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252a51bb427f9ea10800000000000000
+      internalID: 1939352851689349714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_42
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 37
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54eb21d6fd88c8780800000000000000
+      internalID: -8679411888660758971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_43
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 43
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebfb76190be25360800000000000000
+      internalID: 7157041182109596654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Impacto2_44
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 22
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ca9170435d67660800000000000000
+      internalID: 7383323058554645649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Impacto2_0: 7683057314925666086
+      Impacto2_1: 7085422095315621797
+      Impacto2_10: 680256030486623121
+      Impacto2_11: -9006245775949003320
+      Impacto2_12: 5905523948958625622
+      Impacto2_13: 5797227590967914782
+      Impacto2_14: -4849631555460687644
+      Impacto2_15: -3696471831457332390
+      Impacto2_16: 6018001085844922890
+      Impacto2_17: 37315288121368530
+      Impacto2_18: -7193476918321589527
+      Impacto2_19: 5506907516508245600
+      Impacto2_2: -398786334992921250
+      Impacto2_20: -5532377357186631688
+      Impacto2_21: 6504014642757752890
+      Impacto2_22: -3267143560787666876
+      Impacto2_23: 8428614243975713247
+      Impacto2_24: 4434871810231721501
+      Impacto2_25: -3115619782934810860
+      Impacto2_26: -8343584632614824327
+      Impacto2_27: 5126346939713619261
+      Impacto2_28: 7118935630328213858
+      Impacto2_29: 5889175808250307847
+      Impacto2_3: -5417214885199585463
+      Impacto2_30: 7914721688726209253
+      Impacto2_31: 8291652639688919188
+      Impacto2_32: 6937618683715704735
+      Impacto2_33: -7635972128453570894
+      Impacto2_34: -6259384612616758899
+      Impacto2_35: 237178414937223188
+      Impacto2_36: 4555806314999661640
+      Impacto2_37: 4465836002028405685
+      Impacto2_38: -4066390469573438787
+      Impacto2_39: 5816950473032323212
+      Impacto2_4: -1668444814879061976
+      Impacto2_40: 1695586005259080394
+      Impacto2_41: 1939352851689349714
+      Impacto2_42: -8679411888660758971
+      Impacto2_43: 7157041182109596654
+      Impacto2_44: 7383323058554645649
+      Impacto2_5: -8159458688687010923
+      Impacto2_6: -6984750233104420137
+      Impacto2_7: 4105159619438411507
+      Impacto2_8: 2622482940103704353
+      Impacto2_9: 5482383629488507488
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

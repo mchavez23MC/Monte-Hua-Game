@@ -1,66 +1,104 @@
-# Monte Hua · Patio del Ciruelo
+# Monte Hua · La senda del ciruelo
 
-Prototipo 2D para teclado en Unity 6.3 (6000.3.28f1). Incluye un patio lateral, el reto de los tres sellos y un modo de práctica. El audio está desactivado.
+**Materia**: Lenguajes de Programación | **Periodo**: 2026-2 | **Estado**: Completado
 
-## Abrir el proyecto
+Juego de plataformas de acción 2D en Unity. Chung Myung, el Santo de la Espada de la Flor de Ciruelo, despierta cien años después en un cuerpo nuevo y quiere devolverle su gloria a la secta del Monte Hua. Entrena en el patio, sube el acantilado peleando y en la cima enfrenta al campeón de la secta azul. La historia está inspirada en el manhwa *Return of the Mount Hua Sect*.
 
-1. Extrae el ZIP en `~/Documents`. La carpeta `Monte-Hua-Accion` debe contener directamente `Assets`, `Packages` y `ProjectSettings`.
-2. En Unity Hub, ve a **Projects → Add → Add project from disk**. Selecciona esa carpeta y usa el editor 6000.3.28f1. Espera a que termine la importación.
-3. En Unity, abre **Monte Hua → Abrir patio** o haz doble clic en `Assets/Scenes/MonteHua.unity`. Pulsa **Play** y haz clic en **Game** para darle el foco al teclado.
+## Capturas / Demo
 
-En Linux también puedes abrir el proyecto y la escena con el siguiente comando si tu editor está instalado en la ruta estándar de Unity Hub.
+![Menú](docs/screenshots/menu.png)
+![Mapa del camino](docs/screenshots/mapa.png)
+![Nivel 1 · El patio](docs/screenshots/nivel1.png)
+![Nivel 2 · El acantilado](docs/screenshots/nivel2.png)
+![Nivel 3 · Duelo en la cima](docs/screenshots/jefe.png)
+
+## Funcionalidad
+
+- [x] Menú con Nueva partida, Continuar, Créditos y Salir
+- [x] Prólogo de tres páginas y mapa del camino con el estado de cada nivel (bloqueado, disponible o completado con su tiempo)
+- [x] Tarjeta al empezar cada nivel con la historia, el objetivo y los controles; objetivo siempre visible y carteles que enseñan cada control
+- [x] Nivel 1 · El patio: nueve sellos de tres tipos que lanzan ondas; hay que romperlos esquivando con salto o dash
+- [x] Nivel 2 · El acantilado: plataformas, fosos con púas, puente sobre el vacío, dos emboscadas con oleadas y tres altares
+- [x] Nivel 3 · La cima: guardias del templo y duelo con el campeón de la secta azul en dos fases
+- [x] Mismos controles en todo el juego, con ratón: tajo en tres direcciones, rebote sobre enemigos y púas, Qi para curarse
+- [x] HUD común con vidas, puntaje, tiempo y Qi; pausa con Esc
+- [x] Guardado en JSON del progreso y de cada altar
+- [x] Escena final con el resumen de la partida
+- [x] Efectos de sonido y música propios
+- [x] Build para Windows
+
+## Controles
+
+Los tres niveles usan los mismos controles.
+
+| Acción | Tecla |
+|---|---|
+| Moverse | A / D o flechas |
+| Saltar | Espacio (mantener sube más) |
+| Dash | Shift |
+| Tajo | Clic izquierdo |
+| Tajo hacia arriba / abajo | W / S + clic (hacia abajo en el aire rebota) |
+| Curarse | Mantener clic derecho quieto en el suelo (gasta Qi) |
+| Pausa | Esc |
+
+## Tecnologías
+
+`C#` | `Unity 6.6 (6000.6.8f1)` | `Rigidbody2D` | `Tilemap` | `uGUI` | `JsonUtility`
+
+## Ejecución
 
 ```bash
-bash "$HOME/Documents/Monte-Hua-Accion/Abrir-en-Linux.sh"
+git clone https://github.com/mchavez23MC/Monte-Hua-Game.git
+# abrir la carpeta desde Unity Hub con Unity 6000.6.8f1
+# abrir Assets/Scenes/Menu.unity y presionar Play
 ```
 
-## Probar los movimientos en el patio
+Para el ejecutable: **Monte Hua → Compilar para Windows** deja `Builds/MonteHua-Windows.zip`.
+Si se cambian los generadores, **Monte Hua → Crear escenas base** vuelve a armar el menú, el HUD, los niveles 2 y 3 y la escena final.
 
-Al pulsar **Play** en el patio, Chung Myung empieza de pie en el valle. El panel derecho muestra los controles y el nombre del movimiento actual.
+Documentación del Nivel 1: [montaje de los sprites](Assets/Art/Guia/Montaje.txt).
 
-Usa **A/D** para caminar, **Shift** para correr y **Espacio** para saltar. Puedes practicar el dash y los golpes en cualquier parte del escenario. Pulsa **K** o **I** en el suelo para probar los especiales y **Esc** durante el vídeo para omitirlo. En reposo, **Tab** recorre las poses adicionales. Al moverte vuelves al control normal. **F2** alterna entre la prueba libre y el reto de los sellos.
+## Estructura
 
-La [guía de montaje de los sprites](Assets/Art/Guia/Montaje.txt) explica el orden de los dibujos, el pivote y cómo conectarlos al personaje.
+```
+Assets/Scripts/
+├── Comun/    GameManager, HUD, guardado, inventario, interfaces, Enemigo, sonido
+├── Nivel1/   Dojo, Patio, sellos y efectos
+└── Nivel2/   Jugador, Espada, enemigos, rival azul, altares, púas, arenas y carteles (niveles 2 y 3)
+```
 
-## Ver las dos cinemáticas
+## Módulos
 
-Desde la prueba libre, pulsa **K**. Al volver al patio, espera a que se llene la barra de especial y pulsa **I**. Prueba también a mirar hacia la izquierda. **Esc** permite omitir un vídeo. Los dos especiales se activan en el suelo y comparten el ataque Floración del prototipo.
+| Módulo | Responsable | Contenido |
+|---|---|---|
+| A | Mateo Chávez | Nivel 1 (el patio) y Nivel 2 (el acantilado) |
+| B | Jeremy Llerena | Nivel final: la cima y el duelo con el jefe |
 
-Lee [Guia_de_especiales.md](Guia_de_especiales.md) para ver los tiempos, la integración y cómo editar las secuencias de anime 2D.
+## Pilares de programación
 
-## Primera partida
+| # | Pilar | Dónde |
+|:-:|---|---|
+| 1 | Encapsulamiento y propiedades | `Comun/GameManager.cs` (Vidas, Puntaje), `Nivel1/Dojo.cs`, `Nivel2/Jugador.cs` (Qi) |
+| 2 | Herencia y polimorfismo | `Comun/Enemigo.cs` → `Discipulo`, `Espiritu`, `RivalAzul`; `Nivel1/Seal.cs` → `TrainingSeal`, `WaveSeal`, `TwinSeal` |
+| 3 | Interfaces | `IDaniable` (sellos del Nivel 1, jugador y enemigos de los niveles 2 y 3), `IRecolectable` (`FlorCiruelo`) |
+| 4 | Máquina de estados | `Move` en `Dojo.cs`; `EstadoJugador`, `EstadoEnemigo` y `FaseJefe` en los niveles 2 y 3 |
+| 5 | Eventos | `GameManager` (`OnVidasCambiadas`, `OnPuntajeCambiado`, `OnGameOver`, `OnQiCambiado`) → `Hud`; `RivalAzul` → `BarraJefe` |
+| 6 | Corrutinas | Paso de nivel en `Patio`; parpadeo, pausa al golpear, oleadas de la `Arena` y ataques del rival |
+| 7 | Colecciones y LINQ | `Comun/Inventario.cs`, `PantallaFinal.cs`, enemigos vivos en `Arena.cs` |
+| 8 | JSON y excepciones | `Comun/SistemaGuardado.cs` |
 
-Pulsa **F2** para entrar al reto. Avanza a la derecha hasta la flor. Cada sello tiene tres puntos de resistencia. Pulsa **K** para quitar dos y, cuando termine el movimiento, **J** para el último. También puedes usar tres golpes simples. Los dos primeros sellos están hacia la derecha y el último a la izquierda. Cuando el anillo rojo parpadee, salta por encima de la onda o usa el dash para cruzarla. Tienes cinco puntos de vida.
+## Métricas de Progreso
 
-Pulsa **T** si prefieres practicar. Los sellos vuelven a aparecer sin lanzar ondas y puedes probar todos los movimientos sin límite de tiempo.
+| Indicador | Valor |
+|---|---|
+| Niveles | 3 |
+| Scripts de juego | 45 |
+| Pruebas de la lógica del Nivel 1 | `Tests/Comprobar.ps1` |
+| Última actualización | 2026-12-14 |
 
-| Acción | Teclas |
-| --- | --- |
-| Caminar | A y D o flechas laterales |
-| Correr | Mantén Shift al desplazarte |
-| Saltar | Espacio, W o flecha arriba |
-| Dash terrestre o aéreo | L o X |
-| Puño y palma | Pulsa J y vuelve a pulsar J al acabar el golpe |
-| Empalizada del Ciruelo | K |
-| Vendaval de Pétalos | I |
-| Omitir la cinemática | Esc durante el vídeo |
-| Pausa y continuar | Esc |
-| Cambiar entre reto y práctica | T |
-| Reiniciar el modo actual | R |
+## Reflexión y Aprendizajes
 
-Las barras inferiores indican la recarga de dash (0,85 s) y especial (1,65 s). El dash aéreo se recupera al tocar el suelo y completar su recarga.
-
-## Editar el juego
-
-- **Escena** · La cámara sigue al personaje y conserva el encuadre 16∶9. Para comenzar siempre en práctica, activa **Start In Practice** en el componente **Patio** del personaje y guarda la escena.
-- **Arte** · `Assets/Art` contiene los 126 PNG transparentes y el fondo. Los índices 0–35 corresponden a poses, 36–95 a caminar y 96–125 a correr. `sprites.json` conserva el inventario de la versión aprobada. Cada fotograma mide 704 × 560 a 100 píxeles por unidad. El pivote de Unity está a 352 píxeles del borde izquierdo y 20 del borde inferior. Conserva los archivos `.meta` al reemplazar los dibujos.
-- **Movimiento** · `Assets/Scripts/Dojo.cs` define las reglas, tiempos y estados. `SpriteIndex()` elige el dibujo por distancia recorrida o por tiempo. La caminata cubre 240 píxeles del escenario en 60 dibujos y la carrera 360 en 30. El juego utiliza secuencias de sprites por código. Puedes cambiar la duración de los ataques en `Step()` y los dibujos respectivos en `SpriteIndex()`.
-- **Controles e interfaz** · `Assets/Scripts/Patio.cs` lee el teclado con UnityEngine.Input y controla cámara, personaje y marcadores. Mantén **Active Input Handling** en **Input Manager (Old)** o **Both**.
-- **Efectos** · `Assets/Scripts/Garden.cs` genera y reutiliza pétalos, estelas, ondas y sellos.
-- **Nivel** · El suelo es plano. La gravedad, los límites del patio y los impactos se calculan en `Dojo.cs`. Para agregar plataformas en otras alturas hay que ampliar esa lógica.
-
-## Verificar y compilar
-
-Abre la escena y selecciona **Monte Hua → Verificar proyecto**. La consola debe confirmar la cámara, los 126 sprites y sus pivotes. Para probar la lógica fuera del editor, ejecuta `bash Tests/Comprobar.sh` desde la raíz del proyecto en Linux. Ambos scripts admiten la variable `UNITY_EDITOR_DIR` para indicar otra carpeta del editor.
-
-Con el módulo Linux Build Support instalado, elige **Monte Hua → Compilar para Linux**. El ejecutable se genera en `Builds/Linux/MonteHua.x86_64`. Conserva juntos todos los archivos de esa carpeta al distribuir el juego. La compilación y el modo Play requieren que Unity pueda validar su licencia localmente.
+- Habilidades desarrolladas: física 2D con `Rigidbody2D`, Tilemap, máquinas de estado y una base común que comparten los dos niveles.
+- Qué funcionó bien: separar `Comun`, `Nivel1` y `Nivel2` para que cada uno trabaje su nivel sin tocar el del otro.
+- Qué se podría mejorar: dibujos propios para los enemigos y un tercer nivel.
+- Conceptos clave aplicados de la materia: herencia, interfaces, eventos, corrutinas, LINQ y guardado con manejo de excepciones.
