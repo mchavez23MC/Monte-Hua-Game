@@ -1,17 +1,34 @@
 # Monte Hua · Patio del Ciruelo
 
+**Materia:** Lenguajes de Programación · **Período:** 2026-2 · **Estado:** prototipo jugable, sin audio.
+
 Prototipo 2D para teclado en Unity 6.3 (6000.3.28f1). Incluye un patio lateral, el reto de los tres sellos y un modo de práctica. El audio está desactivado.
 
-## Abrir el proyecto
+## Capturas / Demo
 
-1. Extrae el ZIP en `~/Documents`. La carpeta `Monte-Hua-Accion` debe contener directamente `Assets`, `Packages` y `ProjectSettings`.
+Especiales del juego: [Empalizada](Assets/StreamingAssets/MonteHua/Empalizada.webm) y [Vendaval](Assets/StreamingAssets/MonteHua/Vendaval.webm). Son clips del prototipo, no una versión jugable en el navegador.
+
+## Funcionalidad
+
+- Patio de práctica y reto de tres sellos.
+- Movimiento lateral, salto, dash y ataques con estados y recargas en [Dojo.cs](Assets/Scripts/Dojo.cs).
+- Dos cinemáticas integradas en la escena; se pueden omitir con Escape.
+- Hito: [escenas de prueba](https://github.com/mchavez23MC/Monte-Hua-Game/commit/eddef41c).
+
+## Tecnologías
+
+C#, Unity 6.3, sprites PNG y video WebM.
+
+## Ejecución
+
+1. Clona con `git clone https://github.com/mchavez23MC/Monte-Hua-Game.git` o descarga el ZIP. La carpeta raíz debe contener directamente `Assets`, `Packages` y `ProjectSettings`.
 2. En Unity Hub, ve a **Projects → Add → Add project from disk**. Selecciona esa carpeta y usa el editor 6000.3.28f1. Espera a que termine la importación.
 3. En Unity, abre **Monte Hua → Abrir patio** o haz doble clic en `Assets/Scenes/MonteHua.unity`. Pulsa **Play** y haz clic en **Game** para darle el foco al teclado.
 
 En Linux también puedes abrir el proyecto y la escena con el siguiente comando si tu editor está instalado en la ruta estándar de Unity Hub.
 
 ```bash
-bash "$HOME/Documents/Monte-Hua-Accion/Abrir-en-Linux.sh"
+bash ./Abrir-en-Linux.sh
 ```
 
 ## Probar los movimientos en el patio
@@ -64,3 +81,15 @@ Las barras inferiores indican la recarga de dash (0,85 s) y especial (1,65 s). E
 Abre la escena y selecciona **Monte Hua → Verificar proyecto**. La consola debe confirmar la cámara, los 126 sprites y sus pivotes. Para probar la lógica fuera del editor, ejecuta `bash Tests/Comprobar.sh` desde la raíz del proyecto en Linux. Ambos scripts admiten la variable `UNITY_EDITOR_DIR` para indicar otra carpeta del editor.
 
 Con el módulo Linux Build Support instalado, elige **Monte Hua → Compilar para Linux**. El ejecutable se genera en `Builds/Linux/MonteHua.x86_64`. Conserva juntos todos los archivos de esa carpeta al distribuir el juego. La compilación y el modo Play requieren que Unity pueda validar su licencia localmente.
+
+## Métricas de progreso
+
+| Indicador | Valor al 14 de diciembre de 2026 |
+| --- | --- |
+| Commits en main, antes de este README | 2 |
+| Último cambio en código | 2026-12-12 |
+| Pruebas | Script de lógica en Tests/; cobertura porcentual no medida |
+
+## Reflexión y aprendizajes
+
+Separar las reglas del juego de la lectura del teclado permite comprobar el movimiento, el daño y las recargas sin depender de la interfaz. Los especiales dejaron un reto distinto: una animación puede verse bien por sí sola y aun así romper el ritmo si al terminar no devuelve el control. La mejora pendiente es verificar ese regreso en una compilación y agregar una captura de la escena en Play.
