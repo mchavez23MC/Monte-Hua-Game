@@ -594,6 +594,7 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
+  - component: {fileID: 900000081}
   - component: {fileID: 1517807210}
   - component: {fileID: 1517807209}
   m_Layer: 0
@@ -603,6 +604,14 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!81 &900000081
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1517807208}
+  m_Enabled: 1
 --- !u!20 &1517807209
 Camera:
   m_ObjectHideFlags: 0

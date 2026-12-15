@@ -17,6 +17,16 @@ namespace MonteHua
 
         void Start() => Cambiar(pista);
 
+        void Update()
+        {
+            if (!fuente) return;
+            bool atenuar = Time.timeScale == 0f || GameManager.Existe && !GameManager.Instancia.EnJuego
+                && GameManager.Instancia.NivelActual >= 0;
+            fuente.volume = Mathf.MoveTowards(fuente.volume, volumen * (atenuar ? .3f : 1f), Time.unscaledDeltaTime);
+        }
+
+        void OnDestroy() { if (Actual == this) Actual = null; }
+
         public void Cambiar(string nueva)
         {
             fuente = fuente ? fuente : GetComponent<AudioSource>();

@@ -13,6 +13,7 @@ namespace MonteHua
         Garden garden;
         bool paused;
         float fit;
+        double distanciaPasos;
         Vector2 margin;
         GUIStyle label;
 
@@ -51,6 +52,7 @@ namespace MonteHua
             if (Input.GetKeyDown(KeyCode.Escape) && !game.Finished())
             {
                 paused = !paused;
+                Sonido.Tocar(paused ? "pausa" : "continuar", .6f);
                 Time.timeScale = paused ? 0f : 1f;
             }
             if (!paused && !game.Finished())
@@ -59,8 +61,19 @@ namespace MonteHua
                 Move previousState = game.State;
                 int previousSeals = game.Seals;
                 int previousHealth = game.Health;
+                int previousStrength = game.Strength;
+                bool previousWave = game.Wave;
+                double previousX = game.X;
                 game.Tick(Time.deltaTime, ReadKeys());
                 Report(previousState, previousSeals, previousHealth);
+                if (game.Seals == previousSeals && game.Strength < previousStrength) Sonido.Tocar("golpe", .6f);
+                if (!previousWave && game.Wave) Sonido.Tocar("onda", .45f);
+                if (game.State == Move.Walk || game.State == Move.Run)
+                {
+                    distanciaPasos += System.Math.Abs(game.X - previousX);
+                    if (distanciaPasos >= 105) { Sonido.Paso(); distanciaPasos %= 105; }
+                }
+                else distanciaPasos = 0;
                 garden.Advance(game, (float)(game.Clock - previous));
             }
             Present();
@@ -69,7 +82,22 @@ namespace MonteHua
         // Avisa al GameManager de vidas perdidas, sellos rotos y del final del reto.
         void Report(Move previousState, int previousSeals, int previousHealth)
         {
-            if (game.Health < previousHealth) GameManager.Instancia.PerderVida(previousHealth - game.Health);
+            if (game.State != previousState)
+            {
+                switch (game.State)
+                {
+                    case Move.Jump: if (previousState != Move.Dash) Sonido.Tocar("salto", .5f); break;
+                    case Move.Dash: Sonido.Tocar("dash", .6f); break;
+                    case Move.Fist: Sonido.Tocar("tajo", .7f); break;
+                    case Move.Land: Sonido.Tocar("aterrizar", .4f); break;
+                    case Move.Win: Sonido.Tocar("gong", .7f); break;
+                }
+            }
+            if (game.Health < previousHealth)
+            {
+                Sonido.Tocar("danio");
+                GameManager.Instancia.PerderVida(previousHealth - game.Health);
+            }
             if (game.Seals > previousSeals)
             {
                 GameManager.Instancia.SumarPuntaje(100 * (game.Seals - previousSeals));

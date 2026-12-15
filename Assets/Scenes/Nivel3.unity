@@ -9190,6 +9190,7 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
+  - component: {fileID: 900000081}
   - component: {fileID: 1132311382}
   - component: {fileID: 1132311384}
   - component: {fileID: 1132311383}
@@ -9234,6 +9235,14 @@ MonoBehaviour:
   limiteIzquierdo: 1.5
   limiteDerecho: 33.5
   limiteInferior: 5
+--- !u!81 &900000081
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1132311381}
+  m_Enabled: 1
 --- !u!20 &1132311384
 Camera:
   m_ObjectHideFlags: 0

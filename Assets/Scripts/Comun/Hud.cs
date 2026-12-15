@@ -91,13 +91,14 @@ namespace MonteHua
         public void Pausar(bool pausar)
         {
             if (!panelPausa) return;
+            Sonido.Tocar(pausar ? "pausa" : "continuar", .6f);
             panelPausa.SetActive(pausar);
             Time.timeScale = pausar ? 0f : 1f;
         }
 
         public void Continuar() => Pausar(false);
 
-        public void Reintentar() => juego.ReintentarNivel();
-        public void IrAlMenu() => juego.IrAlMenu();
+        public void Reintentar() { Sonido.Tocar("boton", .6f); juego.ReintentarNivel(); }
+        public void IrAlMenu() { Sonido.Tocar("boton", .6f); juego.IrAlMenu(); }
     }
 }

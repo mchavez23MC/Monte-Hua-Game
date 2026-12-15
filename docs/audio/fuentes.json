@@ -1,0 +1,186 @@
+{
+  "boton": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "interface-sounds/click_003.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/interface-sounds/click_003.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "seleccion": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "interface-sounds/tick_001.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/interface-sounds/tick_001.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "pausa": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "interface-sounds/open_001.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/interface-sounds/open_001.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "continuar": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "interface-sounds/close_001.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/interface-sounds/close_001.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "curar": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "interface-sounds/confirmation_002.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/interface-sounds/confirmation_002.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "flor": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "interface-sounds/pluck_001.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/interface-sounds/pluck_001.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "salto": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "rpg-audio/cloth2.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/cloth2.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "dash": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "rpg-audio/knifeSlice2.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/knifeSlice2.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "tajo": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "rpg-audio/knifeSlice.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/knifeSlice.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "onda": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "rpg-audio/cloth3.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/cloth3.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "golpe": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "impact-sounds/impactPunch_medium_000.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactPunch_medium_000.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "danio": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "impact-sounds/impactPunch_heavy_000.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactPunch_heavy_000.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "muerte": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "impact-sounds/impactSoft_heavy_000.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactSoft_heavy_000.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "sello": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "impact-sounds/impactGlass_medium_000.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactGlass_medium_000.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "gong": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "impact-sounds/impactBell_heavy_000.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactBell_heavy_000.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "altar": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "impact-sounds/impactBell_heavy_002.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactBell_heavy_002.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "aterrizar": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "impact-sounds/footstep_concrete_002.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/footstep_concrete_002.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "paso1": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "impact-sounds/footstep_concrete_000.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/footstep_concrete_000.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "paso2": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "impact-sounds/footstep_concrete_001.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/footstep_concrete_001.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "paso3": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "impact-sounds/footstep_concrete_003.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/footstep_concrete_003.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "victoria": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/music-jingles",
+    "archivo": "music-jingles/jingles_PIZZI00.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/music-jingles/jingles_PIZZI00.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "derrota": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/music-jingles",
+    "archivo": "music-jingles/jingles_PIZZI10.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/music-jingles/jingles_PIZZI10.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  },
+  "inicio": {
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "paquete": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "interface-sounds/bong_001.ogg",
+    "descarga": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/interface-sounds/bong_001.ogg",
+    "ajustes": "WAV mono 44.1 kHz; pico -6 dBFS"
+  }
+}

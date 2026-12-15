@@ -222,6 +222,7 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
+  - component: {fileID: 900000081}
   - component: {fileID: 15789614}
   - component: {fileID: 15789613}
   m_Layer: 0
@@ -231,6 +232,14 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!81 &900000081
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 15789612}
+  m_Enabled: 1
 --- !u!20 &15789613
 Camera:
   m_ObjectHideFlags: 0
@@ -2387,7 +2396,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: "Proyecto final \xB7 Lenguajes de Programaci\xF3n \xB7 UEES\n\nNivel 1 (el patio) y Nivel 2 (el acantilado): Mateo Ch\xE1vez\nNivel final (la cima y el duelo con el jefe): Jeremy Llerena\nHistoria inspirada en el manhwa Return of the Mount Hua Sect\n\nFondo del valle y sprites de Chung Myung: arte del Nivel 1\nEnemigos, acantilado, efectos e interfaz: arte hecho para este juego\nEfectos de sonido y m\xFAsica: hechos por c\xF3digo para este juego\nFuente: LegacyRuntime de Unity"
+  m_Text: "Proyecto final \xB7 Lenguajes de Programaci\xF3n \xB7 UEES\n\nNivel 1 (el patio) y Nivel 2 (el acantilado): Mateo Ch\xE1vez\nNivel final (la cima y el duelo con el jefe): Jeremy Llerena\nHistoria inspirada en el manhwa Return of the Mount Hua Sect\n\nFondo del valle y sprites de Chung Myung: arte del Nivel 1\nEnemigos, acantilado, efectos e interfaz: arte hecho para este juego\nSonidos: Kenney.nl (CC0) \xB7 M\xFAsica original del juego\nFuente: LegacyRuntime de Unity"
 --- !u!222 &826816038
 CanvasRenderer:
   m_ObjectHideFlags: 0

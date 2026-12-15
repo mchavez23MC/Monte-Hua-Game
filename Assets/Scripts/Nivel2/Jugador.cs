@@ -213,10 +213,21 @@ namespace MonteHua
             }
         }
 
+        float relojPasos;
+
         void RevisarSuelo()
         {
             Vector2 centro = (Vector2)transform.position + new Vector2(0f, desplazamientoSuelo);
+            bool antesEnSuelo = EnSuelo;
             EnSuelo = Physics2D.OverlapBox(centro, cajaSuelo, 0f, capaSuelo) != null;
+            if (EnSuelo && !antesEnSuelo && cuerpo.linearVelocity.y < -1.5f)
+                Sonido.Tocar("aterrizar", .4f);
+            if (EnSuelo && tiempoDash <= 0f && tiempoHerido <= 0f && Mathf.Abs(cuerpo.linearVelocity.x) > .5f)
+            {
+                relojPasos += Time.fixedDeltaTime;
+                if (relojPasos >= .3f) { Sonido.Paso(); relojPasos %= .3f; }
+            }
+            else relojPasos = 0f;
         }
 
         void Mover(float dt)

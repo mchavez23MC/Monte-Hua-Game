@@ -157,6 +157,7 @@ namespace MonteHua
         {
             if (!EnJuego) return;
             EnJuego = false;
+            Sonido.Tocar("derrota", .8f);
             OnGameOver?.Invoke();
         }
 
@@ -216,6 +217,7 @@ namespace MonteHua
         {
             if (NivelActual < 0) return;
             EnJuego = false;
+            Sonido.Tocar("victoria", .8f);
             Inventario.Registrar(new RegistroNivel(NivelActual + 1, Puntaje - puntajeAlEntrar, TiempoNivel));
             int siguiente = NivelActual + 1;
             UltimoCompletado = NivelActual;

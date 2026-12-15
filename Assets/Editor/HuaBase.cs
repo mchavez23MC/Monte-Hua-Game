@@ -214,7 +214,7 @@ namespace MonteHua
                 + "Historia inspirada en el manhwa Return of the Mount Hua Sect\n\n"
                 + "Fondo del valle y sprites de Chung Myung: arte del Nivel 1\n"
                 + "Enemigos, acantilado, efectos e interfaz: arte hecho para este juego\n"
-                + "Efectos de sonido y música: hechos por código para este juego\n"
+                + "Sonidos: Kenney.nl (CC0) · Música original del juego\n"
                 + "Fuente: LegacyRuntime de Unity",
                 21, Tinta, new Vector2(0, 0), new Vector2(820, 320), TextAnchor.UpperCenter);
             var volver = BotonCon(panel.transform, "Volver  (Esc)", new Vector2(0, -230));
@@ -275,6 +275,7 @@ namespace MonteHua
         internal static Camera Camara(Color fondo)
         {
             var camara = new GameObject("Main Camera") { tag = "MainCamera" }.AddComponent<Camera>();
+            camara.gameObject.AddComponent<AudioListener>();
             camara.clearFlags = CameraClearFlags.SolidColor;
             camara.backgroundColor = fondo;
             camara.transform.position = new Vector3(0, 0, -10);

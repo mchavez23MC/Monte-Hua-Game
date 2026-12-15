@@ -153,6 +153,7 @@ namespace MonteHua
             if (dibujo) dibujo.color = ColorBase;
             if (cuerpo) cuerpo.linearVelocity = Vector2.zero;
             MostrarSprite(Derrota);
+            Sonido.Tocar("muerte", .8f);
             AvisarMuerte();
             CambiarFase(FaseJefe.Derrota);
             StartCoroutine(SecuenciaDerrota());
@@ -284,6 +285,7 @@ namespace MonteHua
             colorActual = ColorBase;
             float duracion = 0.3f / FactorVelocidad;
             float velocidad = VelocidadEstocada * FactorVelocidad * mirando;
+            Sonido.Tocar("dash", .7f);
             tiempo = 0f;
             while (tiempo < duracion && Vivo)
             {
@@ -309,6 +311,7 @@ namespace MonteHua
             yield return new WaitForSeconds(0.3f / FactorVelocidad);
 
             bool golpeo = false;
+            Sonido.Tocar("tajo", .8f);
             MostrarSprite(Tajo);
             golpeo |= RevisarAreaTajo();
             yield return new WaitForSeconds(0.08f / FactorVelocidad);
@@ -344,6 +347,7 @@ namespace MonteHua
                 cuerpo.linearVelocity = Vector2.zero;
                 Vector2 pies = ObtenerPosicionPies();
                 MostrarSprite(GolpeSuelo);
+                Sonido.Tocar("golpe", .9f);
                 LanzarOnda(-1, pies);
                 LanzarOnda(1, pies);
                 yield return new WaitForSeconds(0.2f);

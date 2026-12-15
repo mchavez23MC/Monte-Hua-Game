@@ -56,6 +56,16 @@ namespace MonteHua
             EditorSceneManager.OpenScene(Scene);
             Verify();
             var scenes = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path).ToArray();
+            var audio = new SerializedObject(AssetDatabase.LoadAllAssetsAtPath("ProjectSettings/AudioManager.asset")[0]);
+            if (audio.FindProperty("m_DisableAudio").boolValue)
+                throw new InvalidOperationException("El audio del proyecto está desactivado.");
+            foreach (var escena in scenes)
+            {
+                EditorSceneManager.OpenScene(escena);
+                if (UnityEngine.Object.FindObjectsByType<AudioListener>(FindObjectsSortMode.None).Count(l => l.isActiveAndEnabled) != 1)
+                    throw new InvalidOperationException("Se requiere un AudioListener activo en " + escena);
+            }
+            EditorSceneManager.OpenScene(Scene);
             System.IO.Directory.CreateDirectory(System.IO.Path.GetDirectoryName(path));
             var report=BuildPipeline.BuildPlayer(new BuildPlayerOptions{
                 scenes=scenes,target=target,locationPathName=path,options=BuildOptions.None
