@@ -12,6 +12,8 @@ Juego de plataformas de acción 2D en Unity. Chung Myung, el Santo de la Espada 
 ![Nivel 2 · El acantilado](docs/screenshots/nivel2.png)
 ![Nivel 3 · Duelo en la cima](docs/screenshots/jefe.png)
 
+> 🎬 [Video del juego completo (4:20)](https://github.com/mchavez23MC/Monte-Hua-Game/releases/download/v1.0/MonteHua-video.mp4) · 🎮 [Descargar el juego para Windows](https://github.com/mchavez23MC/Monte-Hua-Game/releases/download/v1.0/MonteHua-Windows.zip)
+
 ## Funcionalidad
 
 - [x] Menú con Nueva partida, Continuar, Créditos y Salir
