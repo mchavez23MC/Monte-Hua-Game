@@ -24,7 +24,7 @@ Juego de plataformas de acción 2D en Unity. Chung Myung, el Santo de la Espada 
 - [x] HUD común con vidas, puntaje, tiempo y Qi; pausa con Esc
 - [x] Guardado en JSON del progreso y de cada altar
 - [x] Escena final con el resumen de la partida
-- [x] Efectos de sonido y música propios
+- [x] Efectos de sonido de Kenney (CC0, fuentes en `docs/audio`) y música original del juego
 - [x] Build para Windows
 
 ## Controles
